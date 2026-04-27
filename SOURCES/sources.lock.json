@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "2.3.0.tar.gz",
+      "gost12": "443c792a2234c952c6cd38176fca24553a364a368fcc7a3f56e387da4027c213",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "2.3.0.tar.gz",
+      "remote_url": "https://github.com/tpm2-software/tpm2-pytss/archive/refs/tags/2.3.0.tar.gz",
+      "sha256": "d101e7c4c9b4c27ccc572e8a16a68d725fdc3fd30fd3e338f21dbf8db83d8bbc",
+      "size": 210816,
+      "token": "https://github.com/tpm2-software/tpm2-pytss/archive/refs/tags/2.3.0.tar.gz",
+      "wanted": "2.3.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "tpm2-pytss",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.3.0-1",
+    "name": "tpm2-pytss",
+    "release": "1",
+    "version": "2.3.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "tpm2-pytss.spec",
+    "gost12": "fd78b7179554c53b0386cafe8ecdcd6b3b722c0a594bb96be2d636cb1df9e0b4",
+    "preprocessed_sha256": "5d56180594d784d6a2d7a0210ee4366bbf6e424268a32dddd26c7d86c0f8e0cf",
+    "sha256": "a2b84298bc982b52350455fc2e03858c1715fd4e933a97711025631178158c72"
+  }
+}
